@@ -1,5 +1,5 @@
 ---
-name: coursework-solution
+name: coursework-solutions
 description: 适用于任何学科的课程解题、证明、计算、编程、概念问答和选择题。依据用户提供的题目、参考解答与课件，保持原始符号和课程风格，提供可核查的括号引用及最终标准核查表。
 ---
 
